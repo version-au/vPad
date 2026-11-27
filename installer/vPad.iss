@@ -14,6 +14,10 @@
 #define AppVer RemoveFileExt(GetVersionNumbersString(SourceExe))
 
 [Setup]
+; signed with the Certum certificate when build.cmd signs (/DSIGN /Svsuite=...sign.cmd): the setup and its uninstaller
+#ifdef SIGN
+SignTool=vsuite
+#endif
 AppId={{03F65620-3C49-4AC0-A0CF-4B60DF14E4F0}
 AppName=vPad
 AppVersion={#AppVer}
