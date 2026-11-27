@@ -3,7 +3,7 @@
 Test with a scratch settings folder so your own vPad is never touched: `set VPAD_DATA_DIR=<scratch folder>` before starting
 `bin\Release\net10.0-windows\vPad.exe`. Servers reads vTerm's real settings.json (read only; `VTERM_DATA_DIR` points it elsewhere).
 
-## 0.1.7 - signed with the Certum certificate
+## 0.1.8 - signed with the Certum certificate
 1. Before building: SimplySign Desktop connected (its tray icon > Connect, the code from the phone). `build.cmd` says "Signed: vPad.exe",
    then Inno Setup signs the setup and its uninstaller. Not connected: a local build says "Building unsigned"; `build.cmd upload` stops.
 2. dist\setup\vPad-setup.exe and the app: right-click > Properties > Digital Signatures - the Certum certificate, with a timestamp.
